@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.sourcelink.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\bin\Release\net10.0\3794. Reverse String Prefix.exe
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\bin\Release\net10.0\3794. Reverse String Prefix.deps.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\bin\Release\net10.0\3794. Reverse String Prefix.runtimeconfig.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\bin\Release\net10.0\3794. Reverse String Prefix.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\bin\Release\net10.0\3794. Reverse String Prefix.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\refint\3794. Reverse String Prefix.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\3794. Reverse String Prefix.genruntimeconfig.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Release\net10.0\ref\3794. Reverse String Prefix.dll

@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\bin\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.exe
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\bin\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.deps.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\bin\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.runtimeconfig.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\bin\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\bin\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.sourcelink.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\refint\1038. Binary Search Tree to Greater Sum Tree.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\1038. Binary Search Tree to Greater Sum Tree.genruntimeconfig.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\1038. Binary Search Tree to Greater Sum Tree\obj\Debug\net10.0\ref\1038. Binary Search Tree to Greater Sum Tree.dll

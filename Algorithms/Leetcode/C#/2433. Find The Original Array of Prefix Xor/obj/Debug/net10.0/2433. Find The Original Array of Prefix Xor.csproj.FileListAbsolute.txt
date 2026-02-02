@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\bin\Debug\net10.0\2433. Find The Original Array of Prefix Xor.exe
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\bin\Debug\net10.0\2433. Find The Original Array of Prefix Xor.deps.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\bin\Debug\net10.0\2433. Find The Original Array of Prefix Xor.runtimeconfig.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\bin\Debug\net10.0\2433. Find The Original Array of Prefix Xor.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\bin\Debug\net10.0\2433. Find The Original Array of Prefix Xor.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.sourcelink.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\refint\2433. Find The Original Array of Prefix Xor.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\2433. Find The Original Array of Prefix Xor.genruntimeconfig.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\2433. Find The Original Array of Prefix Xor\obj\Debug\net10.0\ref\2433. Find The Original Array of Prefix Xor.dll

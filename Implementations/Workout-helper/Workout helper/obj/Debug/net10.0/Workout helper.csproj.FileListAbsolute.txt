@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\bin\Debug\net10.0\Workout helper.exe
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\bin\Debug\net10.0\Workout helper.deps.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\bin\Debug\net10.0\Workout helper.runtimeconfig.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\bin\Debug\net10.0\Workout helper.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\bin\Debug\net10.0\Workout helper.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.sourcelink.json
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\refint\Workout helper.dll
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.pdb
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\Workout helper.genruntimeconfig.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Implementations\Workout-helper\Workout helper\obj\Debug\net10.0\ref\Workout helper.dll

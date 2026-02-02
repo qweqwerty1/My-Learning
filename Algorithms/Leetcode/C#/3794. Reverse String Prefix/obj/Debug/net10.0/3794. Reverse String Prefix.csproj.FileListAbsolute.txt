@@ -1,0 +1,5 @@
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Debug\net10.0\3794. Reverse String Prefix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Debug\net10.0\3794. Reverse String Prefix.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Debug\net10.0\3794. Reverse String Prefix.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Debug\net10.0\3794. Reverse String Prefix.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\github\My-Learning\Algorithms\Leetcode\C#\3794. Reverse String Prefix\obj\Debug\net10.0\3794. Reverse String Prefix.sourcelink.json
