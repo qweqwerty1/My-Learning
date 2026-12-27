@@ -10,14 +10,14 @@ int ischarinString(char*, char);
 int main(){
     char* stones = "aAAbbbb";
     int jewelSize = 0;
-    printf("보석(주얼)의 크기를 입력하세요 : ");
+    printf("주얼의 크기 ");
     scanf("%d",&jewelSize);
     char* jewels = (char*)malloc(jewelSize + 1 * sizeof(char));
     if (jewels == NULL) return 1;
-    printf("개수에 맞는 문자 입력 : ");
+    printf("������ �´� ���� �Է� : ");
     scanf("%s",jewels);
     int result = numJewelsInStones(jewels, stones);
-    printf("결과 값 : %d",result);
+    printf("��� �� : %d",result);
 
     free(jewels);
     return 0;

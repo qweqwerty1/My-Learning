@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("88. Merge Sorted Array")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3aecf375da23182ee854a9705ac14788b3c9b47b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10c81bb93cfc2e7a004acf9ba23608d70bdec623")]
 [assembly: System.Reflection.AssemblyProductAttribute("88. Merge Sorted Array")]
 [assembly: System.Reflection.AssemblyTitleAttribute("88. Merge Sorted Array")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

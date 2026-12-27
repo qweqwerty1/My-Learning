@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <string.h>
+
+char* largestOddNumber(char* num) {
+    int n = strlen(num);
+    for(int i = n - 1;i >= 0;i--){
+        if((num[i] - '0') % 2 != 0){
+            num[i + 1] = '\0';
+            return num;
+        }
+    }
+    return "";
+}

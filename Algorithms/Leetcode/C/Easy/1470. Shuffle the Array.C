@@ -6,21 +6,21 @@ int* shuffle(int* nums, int numsSize, int n, int* returnSize);
 int main(){
     int numsSize;
     int returnSize = 0;
-    printf("ë°°ì—´ì˜ í¬ê¸° : ");
+    printf("¹è¿­ÀÇ Å©±â : ");
     scanf("%d",&numsSize);
     int n = numsSize/2;
     int* nums = (int*)malloc(numsSize*sizeof(int));
     if (nums == NULL) return 1;
 
     for(int i = 0;i < numsSize;i++){
-        printf("%dë²ˆì§¸ ì›ì†Œì˜ ê°’ : ",i);
+        printf("%d¹øÂ° ¿ø¼ÒÀÇ °ª : ",i);
         int v;
         scanf("%d",&v);
         nums[i] = v;
     }
 
     int* result = shuffle(nums,numsSize,n,&returnSize);
-    printf("ê²°ê³¼ ê°’(ë°°ì—´) : ");
+    printf("°á°ú °ª(¹è¿­) : ");
     for(int i = 0;i < returnSize;i++){
         printf("%d ",result[i]);
     }

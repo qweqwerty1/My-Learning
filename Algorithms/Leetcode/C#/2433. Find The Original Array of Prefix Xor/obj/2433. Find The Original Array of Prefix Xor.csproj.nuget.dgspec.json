@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\JSP\\github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj": {}
+    "C:\\Users\\user\\Desktop\\JSP\\Github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\JSP\\github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj": {
+    "C:\\Users\\user\\Desktop\\JSP\\Github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\JSP\\github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Desktop\\JSP\\Github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj",
         "projectName": "2433. Find The Original Array of Prefix Xor",
-        "projectPath": "C:\\Users\\user\\Desktop\\JSP\\github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj",
+        "projectPath": "C:\\Users\\user\\Desktop\\JSP\\Github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\2433. Find The Original Array of Prefix Xor.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\JSP\\github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\obj\\",
+        "outputPath": "C:\\Users\\user\\Desktop\\JSP\\Github\\My-Learning\\Algorithms\\Leetcode\\C#\\2433. Find The Original Array of Prefix Xor\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,15 @@
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.AssemblyInfo.cs
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.sourcelink.json
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\bin\Debug\net10.0\1758. Binary String.exe
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\bin\Debug\net10.0\1758. Binary String.deps.json
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\bin\Debug\net10.0\1758. Binary String.runtimeconfig.json
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\bin\Debug\net10.0\1758. Binary String.dll
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\bin\Debug\net10.0\1758. Binary String.pdb
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.dll
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\refint\1758. Binary String.dll
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.pdb
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\1758. Binary String.genruntimeconfig.cache
+C:\Users\user\Desktop\JSP\Github\My-Learning\Algorithms\Leetcode\C#\1758. Binary String\1758. Binary String\obj\Debug\net10.0\ref\1758. Binary String.dll

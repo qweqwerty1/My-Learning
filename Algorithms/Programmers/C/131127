@@ -1,0 +1,8 @@
+#include <stdio.h>
+#include <stdbool.h>
+#include <stdlib.h>
+
+int solution(const char** want, size_t want_len, int* number, size_t number_len, const char** discount, size_t discount_len) {
+    int answer = 0;
+    return answer;
+}

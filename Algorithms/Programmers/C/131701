@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <stdbool.h>
+#include <stdlib.h>
+
+#define biggerY(x,y) do {\
+    if((x) >= (y)) { \
+        (x) -= (y); \
+    } \
+} while(0) 
+
+int solution(int* elements, size_t elements_len) {
+    int bucket[1000] = {0};
+    bool* visited = calloc(1000001, sizeof(bool));
+    int count = 0;
+
+    for(size_t i = 0;i < elements_len;i++){
+        for(size_t j = 0;j < elements_len;j++){
+            size_t target_index = j + i;
+            biggerY(target_index, elements_len);
+            int sum = (bucket[j] += elements[target_index]);
+
+            if(!visited[sum]) {
+                visited[sum] = true;
+                count++;
+            }
+        }
+    }
+
+    free(visited);
+    return count;
+}

@@ -1,0 +1,3 @@
+SELECT C.name AS Customers FROM CUSTOMERS AS C
+LEFT JOIN ORDERS AS O ON C.id = O.customerId
+WHERE O.id IS NULL;
